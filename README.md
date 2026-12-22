@@ -36,4 +36,4 @@ Salin folder `skills/` ke folder custom skills agent tujuan, lalu suruh agent me
 
 ## Catatan
 
-Repo ini paket lokal. Belum dipublish ke GitHub. Jangan masukkan API key, token, password, seed phrase, atau data pribadi ke repo ini.
+Repo ini dipublish di GitHub: https://github.com/Bayu888765/0xb-video-skills Jangan masukkan API key, token, password, seed phrase, atau data pribadi ke repo ini.
