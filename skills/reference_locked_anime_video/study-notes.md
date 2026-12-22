@@ -5,7 +5,7 @@ Detail behind the core rules in SKILL.md, gathered 19 to 20 December 2026. Open 
 ## Cinematography learned from the Shan vs Aries reference video (19 Dec 2026)
 
 Study source: 43-second reference clip supplied by the user, frames 0-43s, studied in
-`~/workspace/your_files/anime-raja-iblis/study-video-referensi-shan-aries.md`.
+`deliverables/anime-raja-iblis/study-video-referensi-shan-aries.md`.
 Learn the cinematography, never copy the old designs in that clip.
 
 - Establishing first, action later. Open extreme wide so the viewer knows the space,
@@ -41,7 +41,7 @@ Learn the cinematography, never copy the old designs in that clip.
 ## JavaScript form of this skill
 
 The same rules exist as executable JavaScript at
-`~/workspace/custom-skills/reference_locked_anime_video/skill-video-anime.js`
+`skills/reference_locked_anime_video/skill-video-anime.js`
 (`SKILL_VIDEO_ANIME` object plus `buatVideoAnime()` with assertions).
 Read that file before prompting; a clip that would fail its assertions
 (camera not locked, more than one action, wrong side, flask count not 4,
@@ -78,7 +78,7 @@ watchable from here): Kanada sakuga MAD youtube.com/watch?v=ST17s6j0Pow,
 Oscar Explains limited animation youtube.com/watch?v=woUzcWCXfNY, Canipa
 MAPPA spotlight youtube.com/watch?v=7guCSs-gQs4, slop.cc impact frames wiki,
 note.com Yuji vs Choso composition analysis. Full notes:
-~/workspace/goals/latihan-mingguan-video-anime-mappa/hidden_files/belajar-2026-12-20.md
+study-sessions/belajar-2026-12-20.md
 
 - Contrast stillness (ma) with explosion. Held poses before and after a big
   action make the action land; uniform full movement for a whole clip reads
@@ -115,7 +115,7 @@ Sources: NobleFrugal Studio "4 Types of Motion" youtube.com/watch?v=iZBKWoSTVX8,
 Stringbing Workshop timing charts (transcript read), "The power of Facial
 EXPRESSIONS" youtube.com/watch?v=KBGTWxZAQYY, Interactive Primer timing/spacing,
 AutoWeeb expression sheets. Notes:
-~/workspace/goals/latihan-mingguan-video-anime-mappa/hidden_files/belajar-2026-12-20-sesi2.md
+study-sessions/belajar-2026-12-20-sesi2.md
 
 - Name the spacing of every action in the prompt, not just "smooth movement".
   Constant spacing reads robotic and belongs to walking/running cycles.
@@ -185,7 +185,7 @@ AutoWeeb expression sheets. Notes:
 Sources: Higgsfield guide checked 19 Dec 2026
 (higgsfield.ai/blog/kling-4-5-multi-shot-video), Higgsfield changelog,
 CineD launch report, animation review tests. Full notes:
-~/workspace/goals/latihan-mingguan-video-anime-mappa/hidden_files/belajar-kling45-2026-12-20.md
+study-sessions/belajar-kling45-2026-12-20.md
 
 - One generation is 3-45s, prompt up to 16,000 tokens, 480p Draft or 1080p
   only, native dialogue/music/effects. A 60s episode needs at least two
@@ -227,7 +227,7 @@ Sources: Manu Mercurial cel shading tutorial youtube.com/watch?v=-IWSJamdVp4
 & Time" youtube.com/watch?v=oz49vQwSoTE and "Edgar Wright - How to Do Visual
 Comedy" youtube.com/watch?v=3FOzD4Sfgag (page + archived subtitles), plus
 slop.cc anime sound effects breakdown. Notes:
-~/workspace/goals/latihan-mingguan-video-anime-mappa/hidden_files/belajar-2026-12-20-sesi4.md
+study-sessions/belajar-2026-12-20-sesi4.md
 
 - Integration pass: tint the character's local colours toward the location's
   ambient (multiply, low opacity) while keeping value information, so the

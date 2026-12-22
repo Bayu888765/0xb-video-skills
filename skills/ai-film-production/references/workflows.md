@@ -98,8 +98,8 @@ Full nine stages, route test, house rules: `workflows-storyboard-first.md`.
 Exit: plan/storyboard/system/table canon (B3b/B4), shots ≥ take, picture lock dated. House rules in detail file (anchor standard, visible cause, position lock, scale relations, light geometry, two-state actions, panels≠consistency, setup system required, B3b canon).
 
 ## Detail Files
-- `~/workspace/custom-skills/ai-film-production/references/workflows-intake.md` — W1 full: interaction contract, grouped intake message. Open with `muse.read` before writing a new project's intake.
-- `~/workspace/custom-skills/ai-film-production/references/workflows-assets-style-session.md` — W2, W6–W9 full: asset build-out/lock gate, coverage ladder, style lock, failure ladder, session open/close. Open with `muse.read` for the named runbook.
-- `~/workspace/custom-skills/ai-film-production/references/workflows-shot-and-scene.md` — W3–W4 full: B7 input derivation, light-reference/preflight, draft/production routes, chaining per model. Open with `muse.read` before drafting a shot or chaining takes.
-- `~/workspace/custom-skills/ai-film-production/references/workflows-repair.md` — W5 full: fault→fix and vendor tables, complete sequence fit + boundary test. Open with `muse.read` before repairing/replacing a take or running sequence fit.
-- `~/workspace/custom-skills/ai-film-production/references/workflows-storyboard-first.md` — W10 full: nine stages with Deliverable/Gate/Reads, route test, animatic ladder, house rules. Open with `muse.read` at stage entry, before route test/animatic.
+- `skills/ai-film-production/references/workflows-intake.md` — W1 full: interaction contract, grouped intake message. Open with `muse.read` before writing a new project's intake.
+- `skills/ai-film-production/references/workflows-assets-style-session.md` — W2, W6–W9 full: asset build-out/lock gate, coverage ladder, style lock, failure ladder, session open/close. Open with `muse.read` for the named runbook.
+- `skills/ai-film-production/references/workflows-shot-and-scene.md` — W3–W4 full: B7 input derivation, light-reference/preflight, draft/production routes, chaining per model. Open with `muse.read` before drafting a shot or chaining takes.
+- `skills/ai-film-production/references/workflows-repair.md` — W5 full: fault→fix and vendor tables, complete sequence fit + boundary test. Open with `muse.read` before repairing/replacing a take or running sequence fit.
+- `skills/ai-film-production/references/workflows-storyboard-first.md` — W10 full: nine stages with Deliverable/Gate/Reads, route test, animatic ladder, house rules. Open with `muse.read` at stage entry, before route test/animatic.

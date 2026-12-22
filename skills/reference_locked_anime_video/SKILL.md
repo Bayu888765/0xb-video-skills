@@ -104,7 +104,7 @@
 
 - Label a stitched draft with missing clips as partial, name the missing clips, and never present it as the full episode the user asked for.
 
-- Copy the deliverable into `~/workspace/your_files/` before you attach it, because an attachment pointing at a project folder may not open in chat.
+- Copy the deliverable into `deliverables/` before you attach it, because an attachment pointing at a project folder may not open in chat.
 
 - Send a compressed copy first when the file is large, keep the full size version and per clip copies ready as fallback, and check the attached path exists before you say the video is sent.
 
@@ -154,10 +154,10 @@
 
 ## Detail files
 
-- `~/workspace/custom-skills/reference_locked_anime_video/study-notes.md` holds the dated study detail behind the shot grammar, covering cinematography from a supplied reference clip, anti-slop fixes, timing and spacing, expression, anticipation and camera moves, Kling 4.5 rules as studied 20 December 2026, cel background and match cut and sound, and fight presentation and effect prompts. Open it with `muse.read` when planning a fight, choosing a tool, or adding a study session.
+- `skills/reference_locked_anime_video/study-notes.md` holds the dated study detail behind the shot grammar, covering cinematography from a supplied reference clip, anti-slop fixes, timing and spacing, expression, anticipation and camera moves, Kling 4.5 rules as studied 20 December 2026, cel background and match cut and sound, and fight presentation and effect prompts. Open it with `muse.read` when planning a fight, choosing a tool, or adding a study session.
 
-- `~/workspace/custom-skills/reference_locked_anime_video/skill-video-anime-umum.js` is the general JavaScript form of this skill, a project template plus style, laws, shot formula, transition, audio, and quality gates for all anime projects. Open it with `muse.read` when the user asks for the skill in JavaScript form or a new project is being set up from the template.
+- `skills/reference_locked_anime_video/skill-video-anime-umum.js` is the general JavaScript form of this skill, a project template plus style, laws, shot formula, transition, audio, and quality gates for all anime projects. Open it with `muse.read` when the user asks for the skill in JavaScript form or a new project is being set up from the template.
 
-- `~/workspace/custom-skills/reference_locked_anime_video/skill-video-anime.js` is the same form filled in for one project, Shan vs Aries, including its character counts and assertions. Open it with `muse.read` only for that project, never as the lock for another one.
+- `skills/reference_locked_anime_video/skill-video-anime.js` is the same form filled in for one project, Shan vs Aries, including its character counts and assertions. Open it with `muse.read` only for that project, never as the lock for another one.
 
-- `~/workspace/custom-skills/reference_locked_anime_video/prompt-v2-anti-slop-samurai-master.js` is a worked anti-slop prompt for the samurai and master project, listing the draft faults it fixes. Open it with `muse.read` when revising that project or as a worked example of the anti-slop fixes.
+- `skills/reference_locked_anime_video/prompt-v2-anti-slop-samurai-master.js` is a worked anti-slop prompt for the samurai and master project, listing the draft faults it fixes. Open it with `muse.read` when revising that project or as a worked example of the anti-slop fixes.

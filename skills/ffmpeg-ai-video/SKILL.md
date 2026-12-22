@@ -3,9 +3,9 @@
 ## STATUS — BACA DULU
 
 **TERINSTAL + TERVERIFIKASI JALAN (4 Des 2026, ~22:05 WIB).**
-Video tes pertama BERHASIL: `~/workspace/notes/ffmpeg-ai-test/output/beach-volleyball-test.mp4`
+Video tes pertama BERHASIL: `workspace/notes/ffmpeg-ai-test/output/beach-volleyball-test.mp4`
 (22,1 detik, 1080×1920, h264+aac, 10,6 MB) + thumbnail. Naskah tes:
-`~/workspace/notes/ffmpeg-ai-test/script.json`. Suara narasi Piper
+`workspace/notes/ffmpeg-ai-test/script.json`. Suara narasi Piper
 (en_US-lessac-medium, offline, kualitas robotik tapi jelas) — BUKAN
 edge-tts. Caption karaoke GAGAL (faster-whisper: `open() got an
 unexpected keyword argument 'metadata_errors'`) — video jadi tanpa
@@ -31,8 +31,8 @@ Tiga jebakan VM ini (semuanya sudah dites 4 Des 2026):
    `-o .../output/beach-volleyball-test.mp4`.
 
 Perintah jalan yang terverifikasi:
-`NO_PROXY= no_proxy= .venv/bin/ffmpeg-ai generate "beach volleyball sunny summer" --script ~/workspace/notes/ffmpeg-ai-test/script.json -o ~/workspace/notes/ffmpeg-ai-test/output/beach-volleyball-test.mp4`
-(dari `~/workspace/tools/ffmpeg-ai`).
+`NO_PROXY= no_proxy= .venv/bin/ffmpeg-ai generate "beach volleyball sunny summer" --script workspace/notes/ffmpeg-ai-test/script.json -o workspace/notes/ffmpeg-ai-test/output/beach-volleyball-test.mp4`
+(dari `workspace/tools/ffmpeg-ai`).
 
 ## Nama
 
@@ -80,7 +80,7 @@ Prasyarat di VM ini: Python 3.12.3 ✅, ffmpeg 8.1.2 ✅, `uv` ❌
 atau `pip install uv`).
 
 ```bash
-cd ~/workspace/tools/ffmpeg-ai
+cd workspace/tools/ffmpeg-ai
 uv pip install -e ".[dev]"        # butuh uv; atau: pip install -e .
 cp .env.example .env              # isi OPENROUTER_API_KEY
 ```
@@ -89,7 +89,7 @@ Key gratis OpenRouter — **USER YANG BUAT SENDIRI, JANGAN dibuatkan
 atas nama user**:
 1. Buka https://openrouter.ai → daftar (email / Google / GitHub).
 2. Keys → Create Key → salin key-nya.
-3. Tempel ke `~/workspace/tools/ffmpeg-ai/.env` sebagai
+3. Tempel ke `workspace/tools/ffmpeg-ai/.env` sebagai
    `OPENROUTER_API_KEY=sk-or-...` (jangan pernah kirim key lewat chat).
 4. Model gratis yang dipakai: `openai/gpt-oss-120b:free` dkk.
    (limit rate free tier berlaku; tool otomatis fallback antar model.)
@@ -167,7 +167,7 @@ caption karaoke (default) / plain / bold-center.
 
 ## File terkait
 
-- Repo: `~/workspace/tools/ffmpeg-ai/` (clone 4 Des 2026)
-- Skill ini: `~/workspace/custom-skills/ffmpeg-ai-video/SKILL.md`
+- Repo: `workspace/tools/ffmpeg-ai/` (clone 4 Des 2026)
+- Skill ini: `skills/ffmpeg-ai-video/SKILL.md`
 - Catatan instalasi/laporan: lihat laporan agen 4 Des 2026
   (status instalasi + uji video masih tertunda persetujuan user).
