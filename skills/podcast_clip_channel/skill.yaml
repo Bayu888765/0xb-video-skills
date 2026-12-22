@@ -1,0 +1,26 @@
+name: podcast_clip_channel
+title: Podcast Clip Channel
+description: Cut one minute podcast clips with the original voice and video for Shorts and Reels, with in-video source credit and a review before scheduling or upload gate.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:76ef4b07-2496-43e2-827d-172700914344
+  - message:e26da6b5-7823-44ad-ae6d-40e9038b2246
+  - message:4ac44e45-77de-48d2-a5b8-7389ba310699
+  - message:1c7596c2-d5d7-46bf-925b-19ed577e3e38
+  - message:6231513f-fea0-4559-977a-3b0302c643c1
+  - message:a47a2275-604b-477a-8164-987e9f17ec49
+  - message:3b9c2631-4242-4bd0-8177-1508c8e3f8f3
+  - message:b53c2966-e97d-4ab9-860e-a5df45d90d98
+  - message:7d313bcb-86f3-4f8c-b4c1-a17411d33766
+  measurement:
+    proxy_metric_id: podcast_clip_original_source_compliance
+    success_criterion: In the 30 day post-install window, podcast clip turns use the original voice and video unless the user asks for an AI version, every prepared clip carries its source name and link, and no clip is uploaded before the user approves that exact clip. The finished clip is shown as a small playable copy with title and in-video speaker and source credit before any scheduling, scheduling counts as uploading and waits for approval of that exact clip, and a failed file attach never moves the upload silently to another browser or account.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-17 the assistant answered a podcast link with a rewritten script and AI scene prompts, and the user corrected it to use the original voice and video from YouTube, message:76ef4b07-2496-43e2-827d-172700914344. The same session the user made Muse the assistant for a daily one minute podcast clip channel, message:e26da6b5-7823-44ad-ae6d-40e9038b2246, and asked whether the second clip would draw a copyright problem, message:4ac44e45-77de-48d2-a5b8-7389ba310699. A skill search found no skill covering cutting original podcast audio into Shorts or Reels. The shipped social publishing skill covers captions and approval in general, and the custom ffmpeg skill makes AI slideshows, which is the opposite of the corrected method. Updated 2026-12-20 after the day 4 clip session. A go-ahead to prepare and schedule, message 1c7596c2-d5d7-46bf-925b-19ed577e3e38, was acted on as upload approval and scheduling started before the user had seen the clip, message 6231513f-fea0-4559-977a-3b0302c643c1. The source credit sat only in the description until the user asked for the source link and speaker name, message a47a2275-604b-477a-8164-987e9f17ec49. The review copy then drew a missing title report, message 3b9c2631-4242-4bd0-8177-1508c8e3f8f3, and would not play, message b53c2966-e97d-4ab9-860e-a5df45d90d98, until a small copy was sent. When the file would not attach, the upload moved to another browser and the user caught the wrong account, message 7d313bcb-86f3-4f8c-b4c1-a17411d33766, though nothing landed there. The update adds in-video credit, a small playable review copy with a still frame, scheduling as uploading behind the review gate, early preparation so review never costs the upload time, and a stop and confirm rule instead of a silent browser or account switch.
+  review_after: '2027-01-16T22:51:00+00:00'
+  reviewed_at: '2026-12-20T23:31:00+00:00'

@@ -1,0 +1,40 @@
+name: reference_locked_anime_video
+title: Reference Locked Anime Video
+description: Verify supplied character images or a prior clip item by item, audit the prompt for space, references, body chain movement, contact and consequence, transitions, and anime shot grammar, and get the storyboard checked before spending generation quota on a matching anime scene or continuation.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:51aad80a-4a9e-4ab7-beba-df9b97e8a345
+  - message:d7ca7b5e-dd4e-445f-863c-c97aded75fb6
+  - message:f03de28b-44f3-4e4e-af7e-b174b5274f7b
+  - message:8695f4b1-f5af-4f2a-8960-137b6076db7d
+  - message:ed26c8a9-3149-4b18-96b9-b846ee29b5c5
+  - message:1fc7cc41-4fe2-448a-b3ba-e79a2e84e86d
+  - message:516f8a81-c982-4cde-b1dc-3233ebe25041
+  - message:772cf3c0-5595-486b-8133-fb4ffa62a0a9
+  - message:510fa586-b49b-44d5-86fa-2a9ce9431a7b
+  - message:e89783d7-a582-4c1d-b85f-3f262cd6b7c9
+  - message:de0f0bb1-f617-4fb1-9e8b-eac545d9bb51
+  - message:97b7d2a8-26d9-4ee1-9b3e-2d87716ac9a3
+  - message:c321f5f5-1547-4b1a-b38a-a5fe0d719980
+  - message:a71607a6-456b-4f74-99b4-b405be3e6012
+  - message:4c9e7280-d04e-41aa-9f7e-0978a8ee5970
+  - message:43b19959-6a28-42d1-811c-7fee3dd0363f
+  - message:1dd963b7-028d-4f6b-84e3-b06c7fc414f3
+  - message:4e75e0bc-a2dd-4cc3-a734-a4fc5925f9dc
+  - message:5fa01d4d-3d24-4a1f-9a78-ed11e2873f59
+  - message:74d182b5-8ab7-46ff-8d31-e412f23461bb
+  - message:d2a965c4-5234-43a5-8fa8-1574e879ee87
+  - message:878333b5-80bc-4163-adc3-2a6e6f2b12a0
+  - message:15f82e01-9bec-49de-9bc6-e9b37a370e54
+  measurement:
+    proxy_metric_id: anime_reference_lock_compliance
+    success_criterion: In the 30 day post-install window, anime generation from a supplied reference shows an itemised lock read from clear frames and a storyboard or comic for the user to check before quota is spent, claims no match that was not compared item by item, verifies the exact account and remaining free quota before generating, audits distance and reference numbering and transitions in the prompt, keeps the movement the user asked for instead of freezing the scene, labels partial drafts as partial, and delivers a compressed copy from the user files folder that opens in chat. Contest criteria and model features do not override the settled shot grammar without the tradeoff being named first, a change made while a generation runs is reported as possibly landing at the old specification, and the climax contact frames are checked for a readable clash before the clip is presented or submitted. Fight movement is written as a body chain with contact and consequence rather than speed alone, the riskiest movement is tested first in the cheapest clip, an edited clip is watched through its opening and splices before it is sent and only the asked fix is made, and a skill packaged for another agent is complete, self tested, attached in the same message, and checked in its files for clashes before merging.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-18 a continuation prompt was presented as checked twice and later versions as matching the first clip, yet the user repeatedly corrected the clothing, face, graphics, and a carried prop, messages 51aad80a-4a9e-4ab7-beba-df9b97e8a345, d7ca7b5e-dd4e-445f-863c-c97aded75fb6, f03de28b-44f3-4e4e-af7e-b174b5274f7b, 8695f4b1-f5af-4f2a-8960-137b6076db7d and ed26c8a9-3149-4b18-96b9-b846ee29b5c5, and asked for a comic version to check first. The same evening the wrong account was nearly used for the scarce free generation, message 1fc7cc41-4fe2-448a-b3ba-e79a2e84e86d. A skill search found the unmanaged anime cinematic studio skill, which teaches a consistency lock and after the fact QC but no procedure for reading a supplied reference frame by frame, marking unreadable details, gating generation on a checked storyboard, or verifying account and quota first. This managed skill adds that verification gate. Updated 2026-12-19 after the next session found the gaps this skill did not cover. The user had to prompt each prompt bug himself, starting with unlocked character distance, message 516f8a81-c982-4cde-b1dc-3233ebe25041, and later rechecks found hard cuts inside clips, wrong reference numbering for a clip with one character absent, and a weapon orientation against the reference. An over safe test prompt froze the characters, message 772cf3c0-5595-486b-8133-fb4ffa62a0a9, a partial set of clips was presented when a full moving episode was asked for, message 510fa586-b49b-44d5-86fa-2a9ce9431a7b, the result still read as AI slop against a named studio style, message e89783d7-a582-4c1d-b85f-3f262cd6b7c9, and transitions had to be locked only after the user demanded it, message de0f0bb1-f617-4fb1-9e8b-eac545d9bb51. One region refusal was also reported as permanent before a retry succeeded the same morning, and the finished draft was attached from a project folder the chat could not open, message 97b7d2a8-26d9-4ee1-9b3e-2d87716ac9a3, then at a size that still would not open, message c321f5f5-1547-4b1a-b38a-a5fe0d719980, until a compressed copy from the user files folder worked. The update adds a prompt audit, continuous movement choreography, transition locking, intermittent block reporting, partial labelling, and openable file delivery to this same skill. Updated 2026-12-20 after a paid contest generation. The first version held one wide locked long take to chase the contest long take criterion and the user judged the camera very strange and the result ugly, message 4c9e7280-d04e-41aa-9f7e-0978a8ee5970, then asked for the usual camera and angle work with attacks and blocks never leaving the frame, message 43b19959-6a28-42d1-811c-7fee3dd0363f. A duration change sent while the generation was already running, message a71607a6-456b-4f74-99b4-b405be3e6012, still landed at the old duration. In the accepted version the user, not the frame check, first spotted that the final sword clash was unclear, message 1dd963b7-028d-4f6b-84e3-b06c7fc414f3. The update adds a contest criteria tradeoff gate, an in-flight change report, and a climax contact readability check to this same skill. Updated 2026-12-21 after an examination day. A skill script announced as attached drew a where is it reply, message 4e75e0bc-a2dd-4cc3-a734-a4fc5925f9dc. A clip made by another agent from this skill was judged stiff in movement and weapon swing, message 5fa01d4d-3d24-4a1f-9a78-ed11e2873f59, and a later fight clip was judged still lacking brutal fighting, message 74d182b5-8ab7-46ff-8d31-e412f23461bb, because contact was minimal and nothing showed consequence. The user asked for a complete package a new agent could understand, message d2a965c4-5234-43a5-8fa8-1574e879ee87. An unasked opening repair was sent unchecked and the user caught that it missed, message 878333b5-80bc-4163-adc3-2a6e6f2b12a0, then told the assistant to stop. The user also asked for the merged skills to be checked for clashes, message 15f82e01-9bec-49de-9bc6-e9b37a370e54. The update adds the body chain, contact and consequence, riskiest movement first, watching your own edit, fixing only what was asked, and complete self tested packaging with a file level clash check.
+  review_after: '2027-01-20T21:51:00+00:00'
+  reviewed_at: '2026-12-21T21:51:00+00:00'
