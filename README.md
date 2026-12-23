@@ -10,6 +10,7 @@ Baca `skills/video-master/SKILL.md` dulu. Itu pintu masuknya. Skill lain adalah 
 
 - `skills/video-master` — peta semua skill video dan aturan gabungan.
 - `skills/reference_locked_anime_video` — anime dengan referensi karakter terkunci, storyboard, shot list, QC.
+- `skills/camera-continuity-prompt-tutor` — tutor prompt kamera dan kontinuitas: pembuka jauh, hold/burst, spatial map, damage ledger, kontak empat tahap, QC per persen klip.
 - `skills/ai-film-production` — produksi film AI, stills-first, storyboard-first, repair-before-reroll.
 - `skills/anime-cinematic-studio` — character bible, character sheet, consistency lock, scene prompt.
 - `skills/text-to-video-generator` — workflow text-to-video umum.
