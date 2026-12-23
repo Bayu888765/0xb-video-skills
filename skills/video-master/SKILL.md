@@ -13,7 +13,7 @@ User adalah sutradara, asisten kru. Bahasa percakapan Indonesia, prompt siap tem
 - `anime-cinematic-studio` — character bible/sheet, consistency lock, prompt per shot Veo/Kling/Runway/Pika, dialog/kamera/lighting/QC.
 - `text-to-video-generator` — naskah jadi video.
 - `ffmpeg-ai-video` — edit deterministik ffmpeg: potong, gabung, subtitle, kompres, impact frame/hitstop frame-exact di edit.
-- `podcast_clip_channel` — Ruang Lega: suara+video asli, judul besar, subtitle kuning, nama pembicara + link sumber di video, review user dulu, upload hanya atas kata jalan, verifikasi akun dan channel yang benar.
+- `podcast_clip_channel` — Ruang Lega: suara+video asli, judul besar, subtitle kuning, nama pembicara + link sumber di video, review user dulu, upload hanya atas kata jalan, verifikasi akun dan channel Ruang Lega.
 - `reel-house-rules` + reel-* — vertikal 9:16, safe area, caption, level audio, render deterministik.
 - `anime-puppet-studio`, `cartoon-3d-short`, `minecraft-*`, `bang-motion`, `captions`, blender-* — gaya/pipeline khusus, pakai hanya bila proyeknya itu; puppet/zoom tidak pernah disajikan setara animasi generate.
 
@@ -21,7 +21,7 @@ User adalah sutradara, asisten kru. Bahasa percakapan Indonesia, prompt siap tem
 1. Studi dulu: buka gambar referensi, ekstrak frame klip referensi, daftar item per item, tandai yang tidak terbaca, jangan mengarang.
 2. Storyboard/komik dicek user sebelum bakar kuota/kredit. Akun, kuota, durasi, biaya diverifikasi di layar; akun mirip dibaca ulang persis.
 3. Lock diulang persis tiap klip: style, karakter dengan hitungan persis prop, ruang kiri-kanan-jarak-skala, eyeline, keadaan senjata, arah cahaya.
-4. Kamera: establishing dulu, makin dekat saat tensi naik, terkunci kebanyakan shot, satu gerakan per shot, hard cut, tanpa whip-pan blur/handheld.
+4. Kamera: establishing dulu, makin dekat saat tensi naik, terkunci kebanyakan shot, satu gerakan per shot, hard cut, whip pan hanya transisi dash, tanpa whip-pan blur saat kontak/handheld.
 5. Gerakan: anticipation-aksi-follow-through, spacing ease-in/out, held pose, ma, tanpa idle, tanpa gerakan robotik seragam.
 6. Efek satu kalimat urutan, berakhir di puncak. Katana satu busur baja putih, bukan energy beam. Speed line di tepi frame.
 7. Benturan: kontak tengah frame terlihat penuh, serangan+blok masuk frame, satu benturan per shot, tanpa penetrasi/grip menyatu/bilah meleleh/tukar sisi, impact frame+hitstop di edit, frame kontak dicek asisten sebelum serah, clash tidak terbaca diakui+diperbaiki.
@@ -40,3 +40,6 @@ User adalah sutradara, asisten kru. Bahasa percakapan Indonesia, prompt siap tem
 - Muse Video: klip pendek, kuota mingguan, 403 wilayah putus-nyambung, satu efek per klip.
 - Presentasi Ogkyoo + efek dogukanbuilds (20 Des 2026).
 - Kegagalan nyata: V1 HappyWan long take kamera aneh, V3 clash tidak jelas, samurai draft AI slop, storyboard panel benturan karakter hilang, gem dobel.
+- Referensi angle kamera dan gaya bertarung 23 Des 2026 dari dua kompilasi anime pilihan user berlaku untuk setiap prompt pertarungan: ritme ma-niat-dash-kontak-akibat-reaksi, jarak kamera jauh-dekat-medium-jauh, kontak terbaca sebelum efek, satu serangan besar per shot, arena berubah, warna elemen tetap, insert sebelum serangan penentu, pose akhir sebagai jembatan, ma sesudah dampak, impact frame hemat, ending menjauh. Detail: `deliverables/duel-penyihir-padang/studi-angle-kamera-gaya-bertarung-23des.md`.
+- Angle studio 23 Des 2026: hindari kamera memutar mengelilingi petarung, lari jauh, lari melengkung/melingkar, trail lingkaran/X, dan exchange berputar. Pakai angle terkunci berubah lewat hard cut, maksimal tiga langkah sebelum kontak, medium terkunci untuk kontak, kamera diam samping untuk locked blades.
+- `camera-continuity-prompt-tutor` — tutor prompt kamera dan kontinuitas 23 Des 2026: rumus shot operator kamera, pembuka jauh, hold/burst, spatial map, damage ledger, motion budget, kontak empat tahap, QC 0/25/50/75/100 persen. Dipakai bersama reference_locked_anime_video, prioritas instruksi user dan storyboard disetujui di atas tutorial.
